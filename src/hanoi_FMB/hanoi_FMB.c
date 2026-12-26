@@ -156,5 +156,5 @@ void timers()
     show_path(start, end, prev, distance);
 
     double time = (double)(finish - begin) / CLOCKS_PER_SEC;
-    printf("Tempo do algoritmo de Ford-MMoore-Bellman: %f segundos\n", time);
+    printf("Tempo do algoritmo de Ford-Moore-Bellman: %f segundos\n", time);
 }

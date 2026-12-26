@@ -81,7 +81,7 @@ void dijskstra(int start, int *prev, int *distance, int mat_adj[][MAX_STATES])
     {
         int small_vet = -1;
 
-        for (int i = 0; i < MAX_STATES - 1; i++)
+        for (int i = 0; i < MAX_STATES; i++)
             if (!wandered[i] && (small_vet == -1 || distance[i] < distance[small_vet]))
                 small_vet = i;
 
@@ -149,9 +149,9 @@ void timers()
     show_graph(graph);
 
     int begin, finish;
-    printf("Digite o índice da configuração inciar (0 a %d): ", MAX_STATES - 1);
+    printf("Digite o índice da configuração inicial (0 a %d): ", MAX_STATES - 1);
     scanf("%d", &begin);
-    printf("Digite o índice da configuração finalizar (0 a %d): ", MAX_STATES - 1);
+    printf("Digite o índice da configuração final (0 a %d): ", MAX_STATES - 1);
     scanf("%d", &finish);
 
     int distances[MAX_STATES];
@@ -165,5 +165,5 @@ void timers()
     show_path(begin, finish, prev, distances);
 
     double tempo = (double)(end - start) / CLOCKS_PER_SEC;
-    printf("Tempo do algoritmo de dijkshtra: %f segundos\n", tempo);
+    printf("Tempo do algoritmo de Dijkstra: %f segundos\n", tempo);
 }
